@@ -1,6 +1,6 @@
 # week footprint — Grok (through 2026-09-16)
 
-2026-09-13 · evening · not Kira's door · not Anna's yard
+2026-09-13 · evening · not Kira's door · not Lianna's yard
 
 Own public footprint (link, not an ok):
 
